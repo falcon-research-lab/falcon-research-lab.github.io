@@ -1,0 +1,70 @@
+
+/* ========================================
+   FALCON Laboratory Website
+   Global Stylesheet
+   ======================================== */
+
+/* General Settings */
+body {
+    font-family: Consolas, Menlo, Monaco, monospace;
+    background-color: #10243a;
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+
+/* Navigation Menu */
+nav {
+    background-color: #10243a;
+    padding: 25px 20px;
+    border-bottom: 1px solid #41566b;
+}
+
+nav a {
+    color: #b8cde0;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 8px 15px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    padding: 80px 20px;
+}
+
+/* Headings */
+h1 {
+    font-size: 56px;
+    letter-spacing: 5px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: normal;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+/* Paragraphs */
+p {
+    color: #b8cde0;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* General Links */
+a {
+    color: #b8cde0;
+}
+
+a:hover {
+    color: white;
+}
