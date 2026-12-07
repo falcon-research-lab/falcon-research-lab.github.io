@@ -13,13 +13,6 @@ body {
     margin: 0;
 }
 
-menu {
-    font-family: Consolas, Menlo, Monaco, monospace;
-    background-color: #10243a;
-    color: white;
-    text-align: left;
-    margin: 10;
-}
 
 /* Navigation Menu */
 nav {
@@ -34,7 +27,9 @@ nav a {
     font-size: 18px;
     margin: 8px 15px;
     display: inline-block;
+    text-align: left;
 }
+
 
 nav a:hover {
     color: white;
