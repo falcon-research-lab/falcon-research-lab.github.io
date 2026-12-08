@@ -85,19 +85,13 @@ a:hover {
 
 
 .image-links {
-    display: flex;
-    justify-content: center;
-    align-items: center;
     gap: 12px;
-    margin-top: 80px;
-    margin-bottom: 120px;
 }
 
 .image-links a {
-    width: 85px;
-    height: 260px;
+    width: 35px;
+    height: 107px;
 }
-
 
 /* ========================================
    Image Link Tooltip
