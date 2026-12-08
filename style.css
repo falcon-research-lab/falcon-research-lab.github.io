@@ -98,3 +98,63 @@ a:hover {
     height: 260px;
 }
 
+
+/* ========================================
+   Image Link Tooltip
+   ======================================== */
+
+.tooltip {
+    position: relative;
+}
+
+/* Tooltip Design */
+.tooltip .tooltip-text {
+    visibility: hidden;
+    opacity: 0;
+
+    position: absolute;
+    bottom: calc(100% + 15px);
+    left: 50%;
+    transform: translateX(-50%);
+
+    background-color: #243e58;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 20px;
+
+    border: 1px solid #65829e;
+    border-radius: 6px;
+
+    white-space: nowrap;
+    z-index: 100;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease,
+                visibility 0.3s ease;
+}
+
+/* Tooltip Arrow */
+.tooltip .tooltip-text::after {
+    content: "";
+    position: absolute;
+
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-width: 8px;
+    border-style: solid;
+    border-color: #243e58 transparent
+                  transparent transparent;
+}
+
+/* Show Tooltip on Hover or Keyboard Focus */
+.tooltip:hover .tooltip-text,
+.tooltip:focus-visible .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+
