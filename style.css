@@ -1,0 +1,43 @@
+/* FALCON Lab — shared stylesheet */
+:root {
+    --bg: #10243a;
+    --text: #ffffff;
+    --muted: #b8cde0;
+    --border: #526c85;
+    --card-width: 190px;
+    --card-gap: 28px;
+    --icon-size: 58px;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Consolas, Menlo, Monaco, monospace;
+    text-align: center;
+}
+a { color: var(--muted); }
+h1 { font-size: clamp(32px, 5vw, 56px); letter-spacing: 5px; }
+h2 { font-size: 24px; font-weight: normal; }
+p { color: var(--muted); line-height: 1.8; }
+.home-main { padding: 80px 20px 50px; flex: 1; }
+.home-main h2 { color: var(--muted); font-size: clamp(16px, 2vw, 22px); }
+.menu-grid { display: flex; justify-content: center; flex-wrap: wrap; gap: var(--card-gap); margin: 100px auto 60px; }
+.menu-card { width: var(--card-width); min-height: 180px; padding: 28px 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; transition: border-color .2s, transform .2s, background-color .2s; }
+.menu-card svg { width: var(--icon-size); height: var(--icon-size); }
+.menu-card strong { color: white; font-size: 17px; letter-spacing: 1px; }
+.menu-card span { font-size: 13px; }
+.menu-card:hover, .menu-card:focus-visible { color: white; border-color: white; background: #172f47; transform: translateY(-4px); }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; padding: 24px; border-bottom: 1px solid #41566b; }
+nav a { text-decoration: none; }
+nav a:hover { color: white; text-decoration: underline; }
+.content { width: min(100%, 1000px); padding: 50px 24px 70px; margin: auto; flex: 1; }
+.content-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,300px),1fr)); gap: 24px; text-align: left; margin-top: 40px; }
+.content-grid section { border: 1px solid var(--border); border-radius: 8px; padding: 22px; }
+.content-grid h2 { font-size: 20px; line-height: 1.5; margin-top: 0; }
+footer { padding: 24px 16px; border-top: 1px solid #41566b; color: var(--muted); font-size: 13px; line-height: 1.8; }
+@media (max-width: 600px) { .home-main { padding-top: 40px; } .menu-grid { margin-top: 45px; gap: 16px; } .menu-card { width: min(100%, 190px); min-height: 145px; } }
+@media (prefers-reduced-motion: reduce) { .menu-card { transition: none; } }
