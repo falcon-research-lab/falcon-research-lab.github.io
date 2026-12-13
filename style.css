@@ -65,3 +65,34 @@ body.subpage {
     color: #475569;
     border-top-color: #d5dee7;
 }
+
+.research-topics {
+    counter-reset: topic;
+}
+
+.research-topic {
+    counter-increment: topic;
+    text-align: left;
+}
+
+.research-topic > h2::before {
+    content: counter(topic) ". ";
+}
+
+/* Division between research topics */
+
+.research-topic + .research-topic {
+    border-top: 1px solid #b8cde0;
+    margin-top: 48px;
+    padding-top: 36px;
+}
+
+/* Research topic heading */
+
+.research-topic > h2 {
+    color: #10243a;
+    font-weight: bold;
+    text-align: left;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #b8cde0;
+}
